@@ -13,7 +13,8 @@ Vanilla Rails 8 app that matches volunteers with events. See README.md for featu
 - Ask before adding a gem.
 - Write tests with Minitest and fixtures.
 - Write plain CSS and reuse the variables in `app/assets/stylesheets/tokens.css`.
-- Sign-in lives on `User`, linked to a `Volunteer` or `Organizer` profile with `delegated_type`.
+- Authentication lives only on `User`. Add new account types as `delegated_type` profiles, never with their own login.
+- Use `params.expect` for strong parameters, not `params.require(...).permit(...)`.
 
 ## Gotchas
 - Action Controller caching is off in development by default. Run `bin/rails dev:cache` to test fragment caching.

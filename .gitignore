@@ -38,3 +38,6 @@
 # Ignore key files for decrypting credentials and more.
 /config/credentials/*.key
 
+# Personal Claude Code settings (shared project skills in .claude/skills stay tracked).
+/.claude/settings.local.json
+
